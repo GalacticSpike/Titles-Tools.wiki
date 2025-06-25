@@ -1,1 +1,1 @@
-Welcome to the Titles-Tools wiki!
+Welcome to my attempt at making a wiki for my resourcepack! It's... harder than I thought but give it some time and it will become even better than the messy PDF File I used for the List of Content before.
