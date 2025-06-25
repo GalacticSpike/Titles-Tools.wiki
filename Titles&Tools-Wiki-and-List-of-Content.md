@@ -7,5 +7,5 @@ This also works via commands or anything that would change the item's name as th
 Some textures in the future will use other components as well, but always in combination with the custom_name component as to avoid unwanted changes to vanilla items.
 
 
-The list of content is available on the sides of this page and is seperated by categories, a kin to the PDF version of said list available in [planetminecraft](https://www.planetminecraft.com/texture-pack/titles-amp-tools-beta-branch-25w03a/)
+The list of content is also available in the original [planetminecraft](https://www.planetminecraft.com/texture-pack/titles-amp-tools-beta-branch-25w03a/) page, which is also being mantained.
 
