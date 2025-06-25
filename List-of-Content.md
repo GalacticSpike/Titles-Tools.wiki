@@ -1,2 +1,0 @@
-Disclaimer!
-The extra lines of text detailing my personal pointers about the items added in the pack will not be part of this list, but will now be present in a seperate section at a later date. Until that is done you can still find them in the original PDF.
